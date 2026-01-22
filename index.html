@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts">
+        <span>❤️</span>
+        <span>💖</span>
+        <span>💕</span>
+        <span>💘</span>
+        <span>❤️</span>
+    </div>
+
+    <div class="card">
+        <h1>🎂 Happy Birthday My Love 🎂</h1>
+
+        <div class="cake" onclick="blowCandle()">
+            <div class="candle">
+                <div class="flame" id="flame"></div>
+            </div>
+            <p class="tap">Tap candle to blow 🕯️</p>
+        </div>
+
+        <p class="typing" id="typing"></p>
+
+        <div class="gallery">
+            <img src="1.jpeg" alt="">
+            <img src="2.jpeg" alt="">
+            <img src="3.jpeg" alt="">
+        </div>
+        
+        <p>Forever Yours❤️<br>-Rohith</p>
+
+    </div>
+
+    <script>
+        function blowCandle(){
+            const flame=
+            document.getElementById("flame");
+            flame.style.display="none";
+            startTyping();
+        }
+        const text=" I Love You Soo Much ❤️ Forever & Always💕";
+        let index=0;
+
+        function startTyping(){
+            if(index<text.length){
+                document.getElementById("typing").innerHTML+=text.charAt(index);
+                index++;
+                setTimeout(startTyping,100);
+            }
+        }
+
+    </script>
+</body>
+</html>

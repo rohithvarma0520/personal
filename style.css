@@ -1,0 +1,222 @@
+body{
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+.hearts{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 1;
+}
+.hearts span{
+    position: absolute;
+    bottom: -40px;
+    font-size: 24px;
+    animation:float 6s linear infinite;
+}
+.hearts span:nth-child(1){
+    left: 5%;
+    animation-delay: 0s;
+}
+.hearts span:nth-child(2){
+    left: 25%;
+    animation-delay: 1s;
+}
+.hearts span:nth-child(3){
+    left: 50%;
+    animation-delay: 2s;
+}
+.hearts span:nth-child(4){
+    left: 75%;
+    animation-delay: 3s;
+}
+.hearts span:nth-child(5){
+    left: 100%;
+    animation-delay: 4s;
+}
+@keyframes float {
+    0%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(-110vh);
+        opacity: 0;
+    }   
+}
+ .card{
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0,3);
+    animation:pop 1.2s ease;
+ }
+ @keyframes pop {
+    from{transform: scale(0.7);opacity: 0;}
+    to{transform: scale(1);opacity: 1;}
+ }
+ h1{
+    color: #ff4d6d;
+    animation:glow 2s infinite alternate;
+ }
+ @keyframes glow {
+    from{text-shadow: 0 0 5px #ff4d6d;}
+    to{text-shadow: 0 0 15px #ff4d6d;}
+ }
+ .cake{
+    margin: 20px 0;
+    cursor: pointer;
+ }
+ .candle{
+    width: 16px;
+    height: 55px;
+    background: #f2f2f2;
+    border: 2px solid #ccc;
+    margin: auto;
+    border-radius: 5px;
+    position: relative;
+ }
+ .flame{
+    width: 15px;
+    height: 15px;
+    background: orange;
+    border-radius: 50%;
+    position: absolute;
+    top: -18px;
+    left: 0;
+    animation:flicker 0.5s infinite;
+ }
+ @keyframes flicker {
+    0%{transform: scale(1);}
+    50%{transform: scale(0.8);}
+    100%{transform: scale(1);}   
+ }
+ .tap{
+    font-size: 12px;
+    color: #777;
+ }
+ .typing{
+    font-size: 18px;
+    color: #ff4d6d;
+    min-height: 24px;
+    margin: 15px 0;
+ }
+ .gallery{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+ }
+ .gallery img{
+    width: 90px;
+    height: 90px;
+    border-radius: 15px;
+    object-fit: cover;
+    animation:pulse 2s infinite;
+ }
+ @keyframes pulse {
+    50%{transform: scale(1.08);}   
+ }
+ .footer{
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+ }
+
+ /* ===============================
+   MOBILE RESPONSIVE MEDIA QUERIES
+   =============================== */
+
+/* Extra small phones (≤360px) */
+@media (max-width: 360px) {
+
+    .card {
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    .typing {
+        font-size: 14px;
+    }
+
+    .tap {
+        font-size: 11px;
+    }
+
+    .gallery img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .candle {
+        height: 45px;
+    }
+
+    .hearts span {
+        font-size: 18px;
+    }
+}
+
+/* Small–normal phones (361px – 480px) */
+@media (max-width: 480px) {
+
+    .card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .typing {
+        font-size: 16px;
+    }
+
+    .gallery img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .hearts span {
+        font-size: 20px;
+    }
+}
+
+/* Large phones / small tablets (481px – 600px) */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .typing {
+        font-size: 17px;
+    }
+
+    .gallery img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .hearts span {
+        font-size: 22px;
+    }
+}
+    
+ 
